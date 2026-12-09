@@ -1,0 +1,51 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+    <main class="mx-auto flex min-h-[65vh] max-w-5xl items-center justify-center px-5 py-14">
+        <section class="relative w-full max-w-3xl overflow-hidden rounded-[24px] border border-pink-300/30 bg-[#5f138f] px-6 py-12 text-center text-white shadow-2xl shadow-purple-950/40 sm:px-12 sm:py-16">
+            <div class="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full border border-pink-200/20"></div>
+            <div class="pointer-events-none absolute -right-8 -top-12 h-40 w-40 rounded-full border border-pink-200/20"></div>
+
+            <div class="relative mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#ff4fb7] text-white shadow-lg shadow-pink-950/30">
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    class="h-8 w-8"
+                    aria-hidden="true"
+                >
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4L19 6" />
+                </svg>
+            </div>
+
+            <p class="relative mt-7 text-sm font-bold uppercase tracking-[0.24em] text-pink-200">
+                Message sent
+            </p>
+            <h1 class="relative mt-3 text-3xl font-black tracking-tight sm:text-5xl">
+                Thank you for reaching out!
+            </h1>
+            <p class="relative mx-auto mt-5 max-w-xl text-base leading-7 text-purple-100 sm:text-lg">
+                Your message is on its way. I appreciate you getting in touch and will get back to you as soon as I can.
+            </p>
+
+            <div class="relative mt-9 flex flex-col justify-center gap-3 sm:flex-row">
+                <a
+                    href="/#contact"
+                    class="rounded-lg bg-[#ff4fb7] px-6 py-3 font-semibold text-white transition hover:bg-[#ff5ec0] focus:outline-none focus:ring-2 focus:ring-pink-200 focus:ring-offset-2 focus:ring-offset-[#5f138f]"
+                >
+                    Back to contact
+                </a>
+                <a
+                    href="/#hero"
+                    class="rounded-lg border border-white/40 px-6 py-3 font-semibold text-white transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-pink-200"
+                >
+                    Return to home
+                </a>
+            </div>
+        </section>
+    </main>
+</BaseLayout>
